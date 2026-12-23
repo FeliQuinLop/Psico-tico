@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../CSS/styles.css">
+    <link rel="icon" type="image/avif" href="../IMGS/logo.avif">
+    <title>Psico-tico registro</title>
+</head>
+<body>
+    <header>
+        <h1><img src="../IMGS/logo.avif" alt="" width="50"> PSICO-TICO</h1>
+        <nav>
+            <a href="../index.html">Inicio</a>
+            <a href="servicios.html">Servicios</a>
+            <a href="nosotros.html">Nosotros</a>
+            <a href="contacto.html">Contacto</a>
+            <a href="login.html">Registro</a>
+        </nav>
+    </header>
+
+    <main>
+        <h2>Pide tu primera cita</h2>
+        <form action="#" method="post">
+            <label>Nombre <input type="text" name="nombre" required minlength="2" maxlength="30"></label>
+            <label>Email <input type="email" name="email" required></label>
+            <label>Nombre de usuario <input type="text" name="usuario" required minlength="2" maxlength="30"></label>
+            <label>Contraseña <input type="password" name="password" required minlength="4" maxlength="10"></label>
+
+            <details>
+                <summary>Más datos (opcional)</summary>
+                <label>Apellido <input type="text" name="apellido" maxlength="30"></label>
+                <label>Teléfono <input type="tel" name="tel"></label>
+                <label>Dirección <input type="text" name="direccion" maxlength="50"></label>
+                <label>Día de nacimiento <input type="number" name="dia" min="1" max="31"></label>
+                <label>Mes <select name="mes">
+                    <option value="">-- Selecciona --</option>
+                    <option value="1">Enero</option>
+                    <option value="2">Febrero</option>
+                    <option value="3">Marzo</option>
+                    <option value="4">Abril</option>
+                    <option value="5">Mayo</option>
+                    <option value="6">Junio</option>
+                    <option value="7">Julio</option>
+                    <option value="8">Agosto</option>
+                    <option value="9">Septiembre</option>
+                    <option value="10">Octubre</option>
+                    <option value="11">Noviembre</option>
+                    <option value="12">Diciembre</option>
+                </select></label>
+                <label>Año <input type="number" name="year" min="1920" max="2020"></label>
+                <p>Intereses:</p>
+                <label class="opcion"><input type="checkbox" name="intereses" value="ansiedad"> Ansiedad</label>
+                <label class="opcion"><input type="checkbox" name="intereses" value="depresion"> Depresión</label>
+                <label class="opcion"><input type="checkbox" name="intereses" value="pareja"> Terapia de pareja</label>
+                <label class="opcion"><input type="checkbox" name="intereses" value="infantil"> Psicología infantil</label>
+                <label>¿Cómo nos conociste? <select name="conocio">
+                    <option value="">-- Selecciona --</option>
+                    <option value="buscador">Buscador</option>
+                    <option value="redes">Redes sociales</option>
+                    <option value="amigo">Recomendación</option>
+                    <option value="otro">Otro</option>
+                </select></label>
+                <p>¿Quieres recibir boletines?</p>
+                <label class="opcion"><input type="radio" name="publicidad" value="si"> Sí</label>
+                <label class="opcion"><input type="radio" name="publicidad" value="no"> No</label>
+                <label>Comentarios <textarea name="comentarios" rows="4" maxlength="300"></textarea></label>
+            </details>
+
+            <label class="opcion"><input type="checkbox" name="acepto" required> Acepto la política de privacidad</label>
+            <input type="submit" value="Registrarse">
+            <input type="reset" value="Borrar">
+        </form>
+    </main>
+
+    <footer>
+        <p>Clínica de salud mental Psico-tico · Calle San Rafael 19, León (Castilla y León) · 641 234 567 · info@psico-tico.com</p>
+    </footer>
+</body>
+</html>

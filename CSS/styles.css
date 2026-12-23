@@ -1,0 +1,96 @@
+/* ===== GENERAL ===== */
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: #FAF7F2;
+    color: #222222;
+    line-height: 1.6;
+}
+main {
+    max-width: 960px;
+    margin: auto;
+    padding: 20px;
+}
+h2, h3 { color: #0F4C5C; }
+h2 { text-align: center; }
+a { color: #0F4C5C; }
+
+/* ===== ENCABEZADO Y PIE ===== */
+header {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 30px;
+    background: white;
+    border-bottom: 4px solid #0F4C5C;
+}
+header h1 { font-size: 24px; color: #0F4C5C; }
+header img { vertical-align: middle; }
+nav a { display: inline-block; padding: 8px 12px; text-decoration: none; }
+nav a:hover { text-decoration: underline; }
+footer {
+    background: #0F4C5C;
+    color: white;
+    text-align: center;
+    padding: 10px 20px;
+}
+
+/* ===== PIEZAS QUE SE REPITEN ===== */
+details, article, form {
+    background: white;
+    border: 1px solid #D9D2C5;
+    border-radius: 10px;
+    padding: 15px 20px;
+}
+details { margin-bottom: 10px; }
+summary { cursor: pointer; font-weight: bold; }
+.tarjetas {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+.tarjetas article { flex: 1; min-width: 220px; }
+.tarjetas img { width: 100%; height: 180px; object-fit: cover; border-radius: 10px; }
+.intro { text-align: center; }
+
+/* ===== INICIO ===== */
+.portada {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 30px;
+}
+.portada div { flex: 1; min-width: 280px; }
+.portada img { width: 100%; max-width: 400px; border-radius: 15px; }
+.portada h2 { text-align: left; font-size: 32px; line-height: 1.2; }
+.boton, input[type=submit], input[type=reset] {
+    display: inline-block;
+    padding: 10px 25px;
+    background: #0F4C5C;
+    color: white;
+    border: 2px solid #0F4C5C;
+    border-radius: 20px;
+    text-decoration: none;
+    cursor: pointer;
+}
+.claro, input[type=reset] { background: white; color: #0F4C5C; }
+
+/* ===== SERVICIOS ===== */
+table { width: 100%; border-collapse: collapse; background: white; }
+th, td { padding: 12px; border-bottom: 1px solid #D9D2C5; text-align: left; }
+thead th { background: #0F4C5C; color: white; }
+td img { width: 120px; border-radius: 10px; }
+
+/* ===== CONTACTO ===== */
+.mapa iframe { width: 100%; height: 350px; border: 0; margin-top: 20px; border-radius: 10px; }
+
+/* ===== REGISTRO ===== */
+form { max-width: 500px; margin: auto; }
+label { display: block; margin-bottom: 10px; }
+input, select, textarea { padding: 8px; }
+input[type=text], input[type=email], input[type=password], input[type=tel], textarea {
+    display: block;
+    width: 100%;
+    box-sizing: border-box;
+}
